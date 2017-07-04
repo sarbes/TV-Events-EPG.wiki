@@ -1,6 +1,6 @@
 # Quellen der Eventsender
 
-Das EPG bedient sich aus mehreren Quellen. Für die Sender gibt es leider keine zentrale Übersicht. Abgesehen vom BR und dem MDR, sowie der Sportschau gibt es nicht einmal einen einheitlichen Sendeplan auf den jeweiligen Webseiten. Oft fehlen genaue Sendetermine, Angaben zum Sendekanal und Sendedauer. Teilweise werden Sendungen nur Minuten vor der Aufschaltung bekanntgegeben. Als Zuschauer hat man keine Chance, sich gezielt Sendungen anzieht.
+Das EPG bedient sich aus mehreren Quellen. Für die Sender gibt es leider keine zentrale Übersicht. Abgesehen vom BR und dem MDR, sowie der Sportschau gibt es nicht einmal einen einheitlichen Sendeplan auf den jeweiligen Webseiten. Oft fehlen genaue Sendetermine, Angaben zum Sendekanal und Sendedauer. Teilweise werden Sendungen nur Minuten vor der Aufschaltung bekanntgegeben. Als Zuschauer hat man keine Chance, sich gezielt Sendungen anzusehen.
 
 ## Arte
 Arte hat zwei verschiedene Sammelstellen, wo sie Konzerte ankündigen:
