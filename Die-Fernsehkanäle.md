@@ -6,14 +6,15 @@ Die öffentlich rechtlichen Fernsehanstalten bieten Zugriff auf dutzende Livestr
 
 | Sender | Anzahl Streams | immer aktiv |
 | --- | --- | --- |
+| ARD | 2 | ✓ |
 | Arte | 3 | x |
 | BR | 4 | ✓ |
 | HR | 2 | x |
 | MDR | 3 | ✓ |
 | NDR | 3 | ✓ |
 | NDR Spezial* | 6 | ✓ |
-| RBB | 1 | x |
+| RBB | 1 | ✓ |
 | WDR | 4 | ✓ |
 | ZDF | 6 | x |
 
-Einige der Streams werden nur unmittelbar vor dem Sendestart aktiv geschalten.
+*Diese Streams werden nur unmittelbar vor dem Sendestart aktiv geschalten.
